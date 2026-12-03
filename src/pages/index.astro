@@ -1,0 +1,72 @@
+---
+import Base from "../layouts/Base.astro";
+import sitio from "../data/sitio.json";
+import { Boton, ICO, Art, SelloFishy } from "../lib/ui.js";
+import { linkWhatsapp } from "../lib/whatsapp.js";
+
+const nov = sitio.novedades;
+const wa = linkWhatsapp("inicio");
+const jsonld = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: sitio.nombreCompleto,
+  url: Astro.site?.href,
+  inLanguage: "es-AR",
+};
+---
+<Base titulo="Fishy · Resto de mar en Río Cuarto" jsonld={jsonld}>
+  <div class="stage">
+    <div class="stage-art" aria-hidden="true">
+      <span class="agua"></span>
+      <Fragment set:html={Art("pulpo", "pulpo flota") + SelloFishy("seal-big spin")} />
+    </div>
+
+    <section class="hero">
+      <p class="kicker">Restaurante & cafetería · {sitio.ciudad}</p>
+      <h1 class="hero-title">Un mar <em>de</em> sabores<span class="sr-only"> en Fishy, resto de mar en Río Cuarto</span></h1>
+      <p class="hero-text">Pescados, mariscos y <strong>coctelería de autor</strong>. Café desde la mañana, menú ejecutivo al mediodía y <strong>noches con pique</strong>.</p>
+    </section>
+
+    <nav class="grid" aria-label="Accesos">
+      <Fragment set:html={[
+        Boton({ titulo: "Carta de mar", sub: "Hay pique", href: "/carta-de-mar" }),
+        Boton({ titulo: "Bebidas & coctelería", sub: "La marea en tu copa", href: "/bebidas" }),
+        Boton({ titulo: "Cafetería & desayunos", sub: "Una pausa en el puerto", href: "/cafeteria" }),
+        Boton({ titulo: "Menú ejecutivo", sub: "Lun. a vie. al mediodía", href: "/carta-de-mar#g-ejecutivo" }),
+        Boton({ titulo: "Noches especiales", sub: "Miércoles sushi · Jueves paella", href: "/carta-de-mar#g-noches", variant: "naranja" }),
+        Boton({ titulo: "Para los grumetes", sub: "Menores de 12 años", href: "/carta-de-mar#g-grumetes" }),
+        Boton({ titulo: "Anclá tu mesa", sub: "Reservas por WhatsApp", href: wa, variant: "wide accent", icono: ICO.wa,
+          attrs: 'target="_blank" rel="noopener" data-track="click_whatsapp"' }),
+        Boton({ titulo: "Cómo llegar", sub: `${sitio.ciudad} · Ver ubicación`, href: "/donde-estamos", variant: "wide", icono: ICO.pin }),
+      ].join("")} />
+
+      <div class="btn btn--wide novedad" role="group" aria-roledescription="carrusel" aria-label="Novedades">
+        <span class="novedad-tag">Novedad</span>
+        <span class="novedad-body">
+          {nov.map((n, i) => (
+            <a class="novedad-slide" href={n.link} data-novedad={n.id} aria-hidden={i ? "true" : "false"} tabindex={i ? "-1" : undefined}>
+              <span class="novedad-title">{n.titulo}</span><span class="novedad-text">{n.texto}</span>
+            </a>
+          ))}
+        </span>
+        <span class="novedad-arrow" aria-hidden="true">→</span>
+      </div>
+      <div class="novedad-dots">
+        {nov.map((n, i) => <button type="button" data-dot={i} aria-label={`Ver novedad ${i + 1}`} aria-current={String(i === 0)}></button>)}
+      </div>
+    </nav>
+
+    <div class="diferencial" aria-label="Noches y mediodías">
+      <div class="dif"><strong>Sushi</strong><span>Miércoles</span></div>
+      <div class="dif"><strong>Paella</strong><span>Jueves</span></div>
+      <div class="dif"><strong>Ejecutivo</strong><span>Lun. a vie.</span></div>
+    </div>
+  </div>
+
+  <footer class="foot">
+    <Fragment set:html={SelloFishy()} />
+    <p>Restaurante & cafetería · {sitio.ciudad}, {sitio.provincia}</p>
+    <p><a href={sitio.instagram.url} target="_blank" rel="noopener">@{sitio.instagram.usuario}</a> · Parte del grupo Marrero</p>
+    {sitio.creditoAgencia.mostrar && <p><a href={sitio.creditoAgencia.url} target="_blank" rel="noopener">{sitio.creditoAgencia.texto}</a></p>}
+  </footer>
+</Base>

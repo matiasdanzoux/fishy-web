@@ -1,0 +1,410 @@
+/* =========================================================
+   TOKENS · manual de marca Fishy (no salir de esta paleta)
+   ========================================================= */
+:root{
+  --azul:#02395A;           /* Dignity Blue · fondo principal */
+  --arena:#E8D1BC;          /* Naive Peach · texto sobre azul, bordes, fondo de la carta */
+  --naranja:#D8661A;        /* Invigorate · acento, CTA, destacados */
+  --hielo:#BAD2E2;          /* Icelandic · ilustraciones */
+  --celeste:#6CA5D8;        /* Regale Blue · bebidas */
+  --blanco:#FFFFFF;
+
+  /* Addington (manual) → Fraunces hasta tener la licencia web. Helvetica del sistema para lo secundario. */
+  --f-display:"Addington CF","Fraunces",Georgia,serif;
+  --f-label:"Helvetica Neue",Helvetica,Arial,sans-serif;
+
+  --col:480px;
+  --gutter:16px;
+  --radius:16px;
+  --border:1.25px;
+  --topbar:64px;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:120px}
+body{
+  margin:0;min-height:100dvh;
+  background:var(--azul);
+  color:var(--arena);
+  font-family:var(--f-label);
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+svg{display:block}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+:focus-visible{outline:2px solid var(--naranja);outline-offset:3px;border-radius:6px}
+
+/* Columna de la app: en celular ocupa todo; en tablet queda centrada */
+.app{position:relative;max-width:var(--col);margin:0 auto;min-height:100dvh;overflow-x:clip;background:var(--azul)}
+.app.is-light{background:var(--arena);color:var(--azul)}
+.app.is-celeste{background:var(--celeste);color:var(--azul)}
+@media (min-width:520px){
+  .app{box-shadow:0 0 0 1px rgba(232,209,188,.12),0 30px 80px rgba(0,0,0,.35)}
+}
+
+/* Ilustraciones del manual, pintadas con máscara */
+.art{display:inline-block;flex:none;background-color:currentColor;-webkit-mask:var(--src) center/contain no-repeat;mask:var(--src) center/contain no-repeat}
+
+/* =========================================================
+   TOPBAR
+   ========================================================= */
+.topbar{
+  position:sticky;top:0;z-index:30;height:var(--topbar);
+  display:flex;align-items:center;justify-content:space-between;
+  padding:0 var(--gutter);
+  background:rgba(2,57,90,.92);
+  -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+  border-bottom:1px solid rgba(232,209,188,.18);
+  color:var(--arena);
+}
+.topbar-left{display:flex;align-items:center;gap:6px}
+.back{display:grid;place-items:center;width:36px;height:36px;margin-left:-8px;border-radius:50%;color:var(--arena)}
+.brand{display:block;color:var(--arena);text-decoration:none}
+.burger{width:44px;height:44px;margin-right:-10px;display:grid;place-items:center;color:var(--arena)}
+.burger span{display:block;width:22px;height:1.5px;background:currentColor;border-radius:2px;box-shadow:0 -7px 0 currentColor,0 7px 0 currentColor}
+
+/* Logo (vectores del manual): FISHY en el color del texto, RESTO DE MAR en naranja */
+.logo{display:inline-flex;flex-direction:column;align-items:center;gap:4px;color:inherit;line-height:0}
+.logo svg{width:100%;height:auto}
+.logo svg path{fill:currentColor}
+.logo-palabra{display:block;width:84px}
+.menu-logo .logo-palabra{width:120px}
+.menu-logo .logo-claim{width:86px}
+.logo-claim{display:block;width:60px;color:var(--naranja)}
+
+/* Sello giratorio */
+.sello{position:relative;display:block}
+.sello-anillo{width:100%;height:100%}
+.sello-centro{position:absolute;left:50%;top:50%;width:30%;height:42%;transform:translate(-50%,-50%)}
+
+/* =========================================================
+   HOME
+   ========================================================= */
+.stage{position:relative;isolation:isolate;padding-bottom:8px}
+.stage-art{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+/* Textura de agua marmolada del manual */
+.agua{
+  position:absolute;inset:-40px -60px auto;height:900px;background:var(--celeste);opacity:.22;
+  -webkit-mask:url("/assets/agua.webp") top center/cover no-repeat;mask:url("/assets/agua.webp") top center/cover no-repeat;
+}
+.pulpo{position:absolute;top:170px;left:50%;width:520px;aspect-ratio:1;color:var(--hielo);opacity:.16;transform:translateX(-46%)}
+.flota{animation:flota 9s ease-in-out infinite alternate}
+@keyframes flota{0%{transform:translateX(-46%) rotate(-3deg)}100%{transform:translateX(-46%) rotate(2deg) translateY(-12px)}}
+.seal-big{position:absolute;top:-118px;right:-118px;width:250px;height:250px;color:var(--naranja);opacity:.3}
+.spin .sello-anillo{animation:spin 40s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+.hero{padding:30px var(--gutter) 18px}
+.kicker{
+  margin:0;font-family:var(--f-label);font-weight:700;
+  font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--celeste);
+}
+.hero-title{
+  margin:10px 0 12px;font-family:var(--f-display);font-weight:400;font-style:italic;
+  font-size:clamp(40px,12.5vw,54px);line-height:.98;color:var(--arena);letter-spacing:-.01em;
+}
+.hero-title em{color:var(--naranja)}
+.hero-text{margin:0;max-width:34ch;font-family:var(--f-display);font-size:15px;line-height:1.5;color:var(--arena);opacity:.9}
+.hero-text strong{font-weight:500;color:var(--blanco)}
+
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:6px var(--gutter) 12px}
+.btn{
+  position:relative;min-height:112px;padding:14px 10px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;
+  text-align:center;text-decoration:none;color:var(--arena);
+  border:var(--border) solid var(--arena);border-radius:var(--radius);
+  background:rgba(2,57,90,.35);
+  -webkit-backdrop-filter:blur(1.5px);backdrop-filter:blur(1.5px);
+  transition:background-color .2s,color .2s,border-color .2s,transform .12s;
+  -webkit-tap-highlight-color:transparent;
+}
+.btn-title{font-family:var(--f-display);font-weight:400;font-style:italic;font-size:21px;line-height:1.08}
+.btn-sub{font-family:var(--f-label);font-weight:700;font-size:8.5px;letter-spacing:.17em;text-transform:uppercase;color:var(--celeste);line-height:1.5}
+.btn-ico{width:22px;height:22px;color:var(--naranja)}
+.btn--wide{grid-column:1 / -1;min-height:92px}
+.btn--naranja{border-color:var(--naranja)}
+.btn--naranja .btn-sub{color:var(--naranja)}
+.btn--accent{background:var(--naranja);border-color:var(--naranja);color:var(--azul)}
+.btn--accent .btn-sub,.btn--accent .btn-ico{color:var(--azul)}
+.btn:active{transform:scale(.98)}
+.btn:active{background:var(--arena);border-color:var(--arena);color:var(--azul)}
+.btn:active .btn-sub,.btn:active .btn-ico{color:var(--azul)}
+@media (hover:hover){
+  .btn:hover{background:var(--arena);border-color:var(--arena);color:var(--azul)}
+  .btn:hover .btn-sub,.btn:hover .btn-ico{color:var(--azul)}
+}
+
+/* Novedades */
+.novedad{flex-direction:row;justify-content:flex-start;gap:14px;padding:16px 18px;text-align:left;border-color:var(--naranja)}
+.novedad-tag{
+  flex:none;align-self:flex-start;padding:5px 9px;border:1px solid var(--naranja);border-radius:999px;
+  font-family:var(--f-label);font-weight:700;font-size:8.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--naranja);
+}
+.novedad-body{flex:1;min-width:0;display:grid}
+.novedad-slide{grid-area:1/1;transition:opacity .45s;text-decoration:none}
+.novedad-slide[aria-hidden="true"]{opacity:0;visibility:hidden}
+.novedad-title{display:block;font-family:var(--f-display);font-style:italic;font-size:21px;line-height:1.1}
+.novedad-text{display:block;margin-top:5px;font-size:12px;line-height:1.45;opacity:.85}
+.novedad-arrow{flex:none;align-self:center;font-size:20px;color:var(--naranja)}
+.novedad-dots{grid-column:1/-1;display:flex;justify-content:center;gap:6px;margin:4px 0 0}
+.novedad-dots button{width:18px;height:18px;display:grid;place-items:center}
+.novedad-dots button::before{content:"";width:6px;height:6px;border-radius:50%;border:1px solid var(--arena)}
+.novedad-dots button[aria-current="true"]::before{background:var(--naranja);border-color:var(--naranja)}
+@media (hover:hover){.novedad:hover .novedad-tag{border-color:var(--azul);color:var(--azul)}.novedad:hover .novedad-arrow{color:var(--azul)}}
+
+/* Diferencial */
+.diferencial{
+  margin:18px var(--gutter) 0;padding:16px 0;border-top:1px solid rgba(232,209,188,.22);border-bottom:1px solid rgba(232,209,188,.22);
+  display:grid;grid-template-columns:repeat(3,1fr);text-align:center;
+}
+.dif strong{display:block;font-family:var(--f-display);font-style:italic;font-weight:400;font-size:21px;color:var(--arena);line-height:1}
+.dif span{display:block;margin-top:6px;font-weight:700;font-size:8px;letter-spacing:.16em;text-transform:uppercase;color:var(--naranja)}
+.dif + .dif{border-left:1px solid rgba(232,209,188,.2)}
+
+/* Footer home */
+.foot{padding:30px var(--gutter) 40px;text-align:center;color:var(--arena)}
+.foot .seal-fishy{width:88px;height:88px;margin:0 auto 12px;color:var(--naranja)}
+.foot p{margin:0;font-size:11px;letter-spacing:.04em;line-height:1.7;opacity:.85}
+.foot a{color:var(--naranja);text-decoration:none}
+
+/* Hero de la 404 */
+.hero + .grid{padding-bottom:40px}
+
+/* =========================================================
+   CARTA
+   ========================================================= */
+.chips{
+  position:sticky;top:var(--topbar);z-index:20;
+  display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;
+  padding:10px var(--gutter);
+  border-bottom:1px solid rgba(2,57,90,.15);
+}
+.is-light .chips{background:var(--arena)}
+.is-celeste .chips{background:var(--celeste)}
+.chips::-webkit-scrollbar{display:none}
+.chip{
+  flex:none;padding:8px 13px;border:1px solid var(--azul);border-radius:999px;
+  font-family:var(--f-label);font-weight:700;font-size:9.5px;letter-spacing:.12em;
+  text-transform:uppercase;white-space:nowrap;text-decoration:none;color:var(--azul);
+  transition:background-color .2s,color .2s;
+}
+.chip[aria-current="true"]{background:var(--azul);color:var(--arena)}
+
+.sheet{position:relative;padding:28px 18px 30px;overflow:hidden}
+
+.carta-head{position:relative;padding-right:96px;min-height:130px;margin-bottom:18px}
+.carta-head .kicker{color:var(--naranja)}
+.is-celeste .carta-head .kicker{color:var(--azul)}
+.carta-title{margin:8px 0 10px;font-family:var(--f-display);font-weight:400;font-style:italic;font-size:38px;line-height:1;color:var(--azul)}
+.is-celeste .carta-title{color:var(--blanco)}
+.carta-h1-frase{display:block;margin-top:8px;font-family:var(--f-label);font-style:normal;font-weight:700;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;line-height:1.5;color:var(--azul)}
+.carta-lede{margin:0;font-family:var(--f-display);font-size:14px;line-height:1.5}
+.grabado{position:absolute;top:-6px;right:-10px;width:100px;height:140px;color:var(--celeste);opacity:.75}
+.grabado--langosta{color:var(--naranja);opacity:.55}
+.is-celeste .grabado{color:var(--hielo);opacity:.9}
+
+.aviso{
+  display:flex;gap:10px;align-items:flex-start;margin:14px 0;padding:12px 14px;
+  border:2px dotted var(--naranja);border-radius:14px;
+  font-family:var(--f-display);font-size:13.5px;font-style:italic;line-height:1.45;
+}
+.aviso-ico{width:16px;height:26px;color:var(--naranja);margin-top:-2px}
+
+.group{padding-top:22px;scroll-margin-top:118px}
+.group + .group{margin-top:10px}
+.group-title{
+  margin:0;font-family:var(--f-display);font-weight:400;font-style:italic;font-size:28px;line-height:1.1;color:var(--azul);
+  display:flex;align-items:center;gap:12px;
+}
+.is-celeste .group-title{color:var(--blanco)}
+.group-title::after{content:"";flex:1;height:0;border-top:1px dotted currentColor;opacity:.6}
+.group-note{margin:6px 0 4px;font-family:var(--f-display);font-size:14px;font-style:italic;line-height:1.45}
+.subhead{
+  margin:18px 0 2px;font-family:var(--f-label);font-weight:700;font-size:9.5px;
+  letter-spacing:.2em;text-transform:uppercase;color:var(--naranja);
+}
+.is-celeste .subhead{color:var(--azul)}
+
+.item{padding:11px 0 10px;border-bottom:1px solid rgba(2,57,90,.1)}
+.item:last-child{border-bottom:0}
+.item-row{display:flex;align-items:baseline;gap:6px}
+.item-name{margin:0;min-width:0;font-family:var(--f-label);font-weight:700;font-size:12.5px;line-height:1.3;text-transform:uppercase;letter-spacing:.05em}
+.leader{flex:1 1 14px;min-width:14px;border-bottom:1.5px dotted currentColor;opacity:.45;transform:translateY(-3px)}
+.price{flex:none;font-family:var(--f-label);font-weight:700;font-size:13.5px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.item-desc{margin:4px 0 0;font-family:var(--f-display);font-size:13.5px;font-style:italic;line-height:1.45;max-width:42ch}
+.item--extra .item-name{font-family:var(--f-display);font-weight:400;font-size:14px;text-transform:none;letter-spacing:0}
+.item--extra .price{font-weight:400}
+.item--extra{padding:7px 0}
+/* Destacados en naranja, como en la carta impresa */
+.is-light .is-star .item-name,.is-light .is-star .price{color:var(--naranja)}
+
+.badges{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+.badge{display:inline-flex;align-items:center;padding:3px 8px;border:1px solid currentColor;border-radius:999px;font-weight:700;font-size:8px;letter-spacing:.13em;text-transform:uppercase}
+.badge--casa{background:var(--naranja);border-color:var(--naranja);color:var(--azul)}
+.is-celeste .badge--casa{background:var(--azul);border-color:var(--azul);color:var(--arena)}
+
+.carta-foot{margin-top:34px;text-align:center}
+.carta-foot .seal-fishy{width:82px;height:82px;margin:0 auto 10px;color:var(--naranja)}
+.is-celeste .carta-foot .seal-fishy{color:var(--azul)}
+.carta-foot p{margin:0;font-size:11px;letter-spacing:.04em}
+.next{
+  display:inline-flex;align-items:center;gap:8px;margin-top:20px;padding:12px 18px;
+  border:1px solid var(--azul);border-radius:999px;text-decoration:none;
+  font-family:var(--f-display);font-style:italic;font-size:17px;
+}
+@media (hover:hover){.next:hover{background:var(--azul);color:var(--arena)}}
+
+.fab{
+  /* 72px: deja libre la esquina del cartel "Powered by Netlify" (obligatorio en el plan Free) */
+  position:fixed;z-index:25;bottom:calc(72px + env(safe-area-inset-bottom));
+  right:max(16px, calc(50vw - var(--col) / 2 + 16px));
+  display:flex;align-items:center;gap:8px;padding:13px 18px;border-radius:999px;text-decoration:none;
+  background:var(--azul);color:var(--arena);border:1px solid var(--naranja);
+  font-weight:700;font-size:10px;letter-spacing:.16em;text-transform:uppercase;
+  box-shadow:0 10px 30px rgba(2,57,90,.35);
+}
+.fab .btn-ico{width:18px;height:18px}
+
+/* Fotos */
+.foto{display:block;width:100%;height:auto;border-radius:12px;background:rgba(2,57,90,.08)}
+.foto-portada{aspect-ratio:16/9;object-fit:cover;margin:0 0 18px}
+.group .foto-portada{margin:12px 0 6px}
+.fotos-grupo{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:12px 0 6px}
+.foto-cuadrada{aspect-ratio:1;object-fit:cover;border-radius:8px}
+.foto-salon{margin-top:24px}
+
+/* Datos pendientes: en naranja mientras el sitio es borrador */
+.pendiente{color:var(--naranja);font-weight:700}
+
+/* Página del local */
+.local-datos{margin:0 0 20px;display:grid;gap:14px}
+.local-datos dt{font-weight:700;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:3px;color:var(--naranja)}
+.local-datos dd{margin:0;font-family:var(--f-display);font-size:15px;line-height:1.5}
+.local-datos a{color:inherit}
+.local-botones{display:grid;gap:10px;margin-bottom:8px}
+.is-light .local-botones .btn{color:var(--azul);border-color:var(--azul);background:transparent}
+.is-light .local-botones .btn .btn-sub{color:var(--azul)}
+.is-light .local-botones .btn--accent{background:var(--naranja);border-color:var(--naranja)}
+@media (hover:hover){.is-light .local-botones .btn:hover{background:var(--azul);color:var(--arena)}.is-light .local-botones .btn:hover .btn-sub,.is-light .local-botones .btn:hover .btn-ico{color:var(--arena)}}
+
+/* =========================================================
+   CAPAS: menú
+   ========================================================= */
+.scrim{position:fixed;inset:0;z-index:40;background:rgba(1,30,48,.6);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .25s,visibility .25s}
+.scrim.is-open{opacity:1;visibility:visible;pointer-events:auto}
+
+.menu{
+  position:fixed;z-index:50;top:0;bottom:0;right:0;width:min(360px,88vw);
+  overflow-y:auto;padding:18px 22px calc(104px + env(safe-area-inset-bottom));
+  background:var(--azul);color:var(--arena);border-left:1px solid rgba(232,209,188,.22);
+  transform:translateX(100%);transition:transform .3s cubic-bezier(.2,.8,.2,1);visibility:hidden;
+}
+.menu.is-open{transform:none;visibility:visible}
+.menu-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+.close{width:40px;height:40px;display:grid;place-items:center;color:var(--arena);font-size:26px;line-height:1;margin-right:-8px}
+.menu .kicker{margin:30px 0 10px}
+.menu-top + .kicker{margin-top:8px}
+.menu-nav a{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:9px 0;border-bottom:1px solid rgba(232,209,188,.14);text-decoration:none}
+.menu-nav a span:first-child{font-family:var(--f-display);font-style:italic;font-size:20px}
+.menu-nav a span:last-child{font-weight:700;font-size:8.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--celeste);white-space:nowrap}
+.menu p,.menu li{margin:0;font-size:12.5px;line-height:1.6}
+.menu ul{list-style:none;margin:0;padding:0}
+.menu .grupo a,.menu .grupo span{display:block;padding:5px 0;text-decoration:none;font-size:13px;opacity:.85}
+.menu .grupo a:hover,.menu-ig:hover{color:var(--naranja);opacity:1}
+.menu-ig{color:var(--arena);text-decoration:none}
+.menu-cta{display:block;margin-top:18px;padding:14px;text-align:center;border-radius:var(--radius);background:var(--naranja);color:var(--azul);text-decoration:none;font-weight:700;font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+.menu-sello{margin-top:28px}
+.seal-fishy--menu{width:72px;height:72px;color:var(--naranja)}
+
+/* =========================================================
+   MOVIMIENTO REDUCIDO
+   ========================================================= */
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+}
+
+/* =========================================================
+   ESCRITORIO (≥ 1024px): la columna se expande y el menú pasa a la barra.
+   ========================================================= */
+.topnav{display:none}
+@media (min-width:1024px){
+  :root{--col:1180px;--gutter:40px;--topbar:76px}
+  .app{box-shadow:none}
+  .logo-palabra{width:96px}
+  .logo-claim{width:68px}
+
+  .topbar-left{flex:none}
+  .topnav{display:flex;align-items:center;gap:4px;margin-left:auto;margin-right:18px}
+  .topnav a{
+    padding:9px 12px;border-radius:999px;text-decoration:none;color:var(--arena);white-space:nowrap;
+    font-weight:700;font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;
+    transition:color .2s,background-color .2s;
+  }
+  .topnav a:hover,.topnav a[aria-current="page"]{background:rgba(232,209,188,.14)}
+  .topnav .topnav-cta{margin-left:10px;padding:10px 18px;background:var(--naranja);color:var(--azul)}
+  .topnav .topnav-cta:hover{background:var(--arena)}
+
+  /* Inicio */
+  .hero{padding:72px var(--gutter) 34px}
+  .hero-title{font-size:96px;margin:14px 0 20px}
+  .hero-text{font-size:19px;max-width:44ch}
+  .kicker{font-size:11px}
+  .grid{grid-template-columns:repeat(4,1fr);gap:16px;padding:10px var(--gutter) 16px}
+  .btn{min-height:150px}
+  .btn-title{font-size:26px}
+  .btn-sub{font-size:9.5px}
+  .btn--wide{grid-column:span 2;min-height:120px}
+  .novedad.btn--wide{grid-column:span 4}
+  .novedad-title{font-size:26px}
+  .pulpo{width:760px;top:40px;left:auto;right:-120px;opacity:.13;transform:none}
+  @keyframes flota{0%{transform:rotate(-3deg)}100%{transform:rotate(2deg) translateY(-12px)}}
+  .seal-big{width:300px;height:300px;top:30px;right:auto;left:62%}
+  .agua{height:1200px}
+  .diferencial{margin:30px var(--gutter) 0;padding:26px 0}
+  .dif strong{font-size:30px}
+  .dif span{font-size:9.5px}
+  .foot{padding:50px var(--gutter) 60px}
+
+  /* Carta */
+  .chips{padding:12px var(--gutter);justify-content:center;flex-wrap:wrap;overflow:visible}
+  .chip{font-size:10.5px;padding:9px 15px}
+  html{scroll-padding-top:200px}
+  .group{scroll-margin-top:200px}
+  .sheet{padding:56px 56px 56px}
+  .carta-head{padding-right:220px;min-height:200px;margin-bottom:28px}
+  .carta-title{font-size:72px}
+  .carta-h1-frase{font-size:11px}
+  .carta-lede{font-size:18px;max-width:52ch}
+  .grabado{width:180px;height:240px;right:0}
+  .aviso{font-size:15px;max-width:760px}
+  .foto-portada{aspect-ratio:3/1}
+  .carta-head + .foto-portada{aspect-ratio:21/9}
+
+  /* Platos en dos columnas; títulos, notas, avisos y fotos ocupan todo el ancho */
+  .group{display:grid;grid-template-columns:1fr 1fr;column-gap:56px;align-items:start}
+  .group > :not(.item){grid-column:1 / -1}
+  .group-title{font-size:38px}
+  .group-note{font-size:16px}
+  .item{padding:14px 0 13px}
+  .item:last-child{border-bottom:1px solid rgba(2,57,90,.1)}
+  .item-name{font-size:14px}
+  .price{font-size:15px}
+  .item-desc{font-size:15px}
+  .fotos-grupo{grid-template-columns:repeat(auto-fill,minmax(200px,240px));gap:12px}
+
+  /* El botón de reservas ya está fijo en la barra: el flotante taparía precios */
+  .fab{display:none}
+
+  /* Página del local */
+  .local-datos{grid-template-columns:repeat(3,1fr);gap:28px;margin-bottom:32px}
+  .local-datos dd{font-size:17px}
+  .local-botones{grid-template-columns:1fr 1fr;gap:16px}
+}
+@media (min-width:1024px) and (max-width:1199px){.topnav a{padding:9px 8px;letter-spacing:.08em}.topnav .topnav-cta{margin-left:6px}}
+
+/* Espacio al final para que el botón de reservas y el cartel "Powered by Netlify" no tapen el pie */
+#view{padding-bottom:72px}
+.is-light #view,.is-celeste #view{padding-bottom:136px}
+@media (min-width:1024px){.is-light #view,.is-celeste #view{padding-bottom:72px}}

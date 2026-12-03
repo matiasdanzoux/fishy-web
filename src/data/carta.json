@@ -1,0 +1,456 @@
+{
+  "badges": {
+    "casa": "Destacado Fishy",
+    "compartir": "Para compartir"
+  },
+  "categorias": [
+    {
+      "slug": "carta-de-mar",
+      "nombre": "Carta de mar",
+      "titulo": "Hay pique",
+      "frase": "Pescados y mariscos en Río Cuarto",
+      "kicker": "Nuestra carta de mar",
+      "tema": "claro",
+      "grabado": "langosta",
+      "lede": "Pescados, mariscos y algo más para picar. Precios en pesos argentinos.",
+      "imagen": { "src": "/img/salmon-en-miso.webp", "alt": "Salmón en miso con vegetales al wok", "ancho": 1600, "alto": 900 },
+      "avisos": ["Medio plato: 70% del valor original. Consultá qué platos aplican en entradas y pescados & mariscos. Plato compartido: adicional $9.800."],
+      "grupos": [
+        {
+          "id": "ejecutivo", "titulo": "Menú ejecutivo", "chip": "Ejecutivo",
+          "nota": "De lunes a viernes al mediodía.",
+          "items": [
+            { "n": "Menú ejecutivo", "d": "Plato principal + agua o gaseosa", "p": 20000 },
+            { "h": "Plato principal, a elección" },
+            { "n": "Tallarines o ñoquis con salsa fileto, crema o mixta", "x": 1 },
+            { "n": "Milanesa de ternera", "x": 1 },
+            { "n": "Merluza a la romana o grillé", "x": 1 },
+            { "n": "Pollo deshuesado grillé", "x": 1 },
+            { "n": "Cuadril (unidad)", "x": 1 },
+            { "n": "Ensalada caesar", "x": 1 },
+            { "h": "Guarniciones" },
+            { "n": "Papas fritas, puré o ensalada mixta (lechuga, tomate, cebolla)", "x": 1 },
+            { "h": "Postres" },
+            { "n": "Postres de la carta", "v": "20% de descuento", "x": 1 }
+          ]
+        },
+        {
+          "id": "entradas", "titulo": "Entradas",
+          "imagenes": [
+            { "src": "/img/ceviche-de-pesca-del-dia.webp", "alt": "Ceviche de pesca del día con totopos", "ancho": 1600, "alto": 900 },
+            { "src": "/img/langostinos-panko.webp", "alt": "Langostinos panko con alioli y salsa agridulce", "ancho": 800, "alto": 800 }
+          ],
+          "items": [
+            { "n": "Empanada de langostinos y queso", "p": 8000, "star": true },
+            { "n": "Empanada de pesca de río", "p": 7000 },
+            { "n": "Boquerones ahumados", "d": "Con lonjas tostadas de pan, encurtidos y mousse de queso azul", "p": 11800 },
+            { "n": "Ceviche de pesca del día", "d": "Pesca del día, cebolla morada, tomate concassé, cilantro, apio, jugo de lima, limón y totopos", "p": 17200 },
+            { "n": "Ceviche de langostinos", "d": "Langostinos, cebolla morada, tomate concassé, cilantro, almendras, apio, jugo de lima, limón y totopos", "p": 19500 },
+            { "n": "Langostinos panko", "d": "Con alioli de ajo y salsa agridulce", "p": 24000 },
+            { "n": "Rabas crunchis", "d": "Con alioli de ajo y salsa agridulce", "p": 20000 },
+            { "n": "Crocante de pejerrey", "d": "Con salsa brava", "p": 20000 },
+            { "n": "Panera adicional", "p": 4000, "x": 1 }
+          ]
+        },
+        {
+          "id": "tacos", "titulo": "Tacos & wraps", "chip": "Tacos & wraps",
+          "imagen": { "src": "/img/wraps-de-pollo.webp", "alt": "Wraps con papas chips", "ancho": 1600, "alto": 900 },
+          "items": [
+            { "n": "Tacos al estilo Baja California (2)", "d": "Mousse de palta, pescado apanado, salsa llajwa y cilantro", "p": 24000 },
+            { "n": "Tacos de pollo (2)", "d": "Mousse de palta, pollo apanado, salsa llajwa y cilantro", "p": 24000 },
+            { "n": "Wraps de mar con papas chips", "d": "Bastones de pescado apanados fritos y langostinos salteados, coleslaw oriental. Opcional con langostinos $9.000", "p": 23500 },
+            { "n": "Wraps de pollo con papas chips", "d": "Bastones de pollo apanados fritos con coleslaw oriental", "p": 23500, "star": true }
+          ]
+        },
+        {
+          "id": "otras", "titulo": "Otras opciones",
+          "imagenes": [
+            { "src": "/img/duo-de-brusquetas.webp", "alt": "Dúo de brusquetas de gravlax de salmón y de peras asadas", "ancho": 1600, "alto": 900 },
+            { "src": "/img/tabla-de-fiambres.webp", "alt": "Tabla de fiambres y quesos con una copa de vino", "ancho": 800, "alto": 800 }
+          ],
+          "items": [
+            { "n": "Empanada de carne cortada a cuchillo", "p": 7000 },
+            { "n": "Empanada caprese con pesto verde", "p": 7000 },
+            { "n": "Chicken fingers", "d": "Tiritas de pollo frito con papas fritas y salsa barbacoa", "p": 19000 },
+            { "n": "Dúo de brusquetas", "d": "Gravlax de salmón, cebollas encurtidas y crema ácida · Peras asadas, rúcula, mousse de roquefort y nueces", "p": 12000 },
+            { "n": "Tabla de fiambres", "d": "Queso gruyere, queso fymbo, queso especiado, salamín, jamón crudo, jamón cocido y aceitunas", "p": 25000 },
+            { "n": "Pan tumaca", "d": "Tostada de pan de campo con tomate triturado, ajo, aceite de oliva y jamón crudo", "p": 12000 },
+            { "n": "Porción de papas fritas", "p": 9000, "x": 1 }
+          ]
+        },
+        {
+          "id": "triolet", "titulo": "Triolet Fishy", "chip": "Triolet",
+          "imagen": { "src": "/img/conos-de-mar.webp", "alt": "Conos de mar con papas fritas y mayonesa de lima", "ancho": 1600, "alto": 900 },
+          "items": [
+            { "n": "Conos de mar", "d": "Langostinos, rabas y papas fritas con mayonesa de lima", "p": 38900, "star": true },
+            { "n": "Conos mixto", "d": "Chicken fingers, papas fritas, bastones de mozzarella con mayonesa de lima", "p": 32400, "star": true }
+          ]
+        },
+        {
+          "id": "ensaladas", "titulo": "Ensaladas",
+          "imagen": { "src": "/img/gohan-de-langostinos-crispy.webp", "alt": "Gohan de langostinos crispy con arroz, palta y verdeo", "ancho": 1600, "alto": 900 },
+          "items": [
+            { "n": "Amoratta", "d": "Hojas verdes, langostinos, tomates cherries, palta, parmesano y crema ácida", "p": 21000 },
+            { "n": "Ensalada tibia", "d": "Gírgolas, langostinos, cherries confit, hojas verdes, hinojo en láminas, almendras tostadas y vinagreta cítrica", "p": 21000 },
+            { "n": "Buddha bowl de salmón", "d": "Hojas verdes, duraznos asados, gravlax de salmón, cherries, palta y vinagreta cítrica", "p": 23700 },
+            { "n": "Gohan de langostinos crispy", "d": "Arroz, langostinos apanados fritos, kanikama, palta, crema ácida, verdeo, teriyaki y sésamo", "p": 26000, "star": true },
+            { "n": "Caesar de pollo", "d": "Hojas verdes, pollo, parmesano, crutones, aderezo caesar", "p": 18000 },
+            { "n": "Ensalada mediterránea", "d": "Mariscos, langostinos grillé, calamares, mejillones cocidos, hojas verdes, cherries, aceitunas negras, cebolla morada, alcaparras y perejil fresco", "p": 23000 },
+            { "n": "Gohan veggie", "d": "Hongos shiitake, zanahoria, mousse de palta, gírgolas, arroz y microgreens", "p": 23500 }
+          ]
+        },
+        {
+          "id": "pescados", "titulo": "Pescados & mariscos", "chip": "Pescados",
+          "imagenes": [
+            { "src": "/img/pacu-del-litoral.webp", "alt": "Pacú del Litoral con batatas ahumadas y cherries asados", "ancho": 800, "alto": 800 },
+            { "src": "/img/trucha-arcoiris.webp", "alt": "Trucha arcoíris con cremoso de brócoli", "ancho": 800, "alto": 800 },
+            { "src": "/img/trucha-patagonica.webp", "alt": "Trucha patagónica con papas gratinadas y criolla de frutos rojos", "ancho": 800, "alto": 800 },
+            { "src": "/img/pesca-del-dia.webp", "alt": "Pesca del día con papines, chauchas y cherries", "ancho": 800, "alto": 800 },
+            { "src": "/img/cazuela-de-mariscos.webp", "alt": "Cazuela de mariscos con langostinos y mejillones", "ancho": 800, "alto": 800 },
+            { "src": "/img/salon-fishy-lamparas.webp", "alt": "El salón de Fishy con sus lámparas de mimbre", "ancho": 800, "alto": 800 }
+          ],
+          "items": [
+            { "n": "Pacú del Litoral", "d": "Batatas ahumadas, tomates cherries asados y manteca de limón y cilantro", "p": 31000 },
+            { "n": "Salmón en miso", "d": "Marinado en miso con vegetales al wok: brócoli, zanahoria, zucchini, morrón y cebolla", "p": 41000 },
+            { "n": "Pesca del día", "d": "Con ensalada tibia de papines, chauchas, tomates cherries y chimi de hierbas", "p": 29500 },
+            { "n": "Trucha arcoíris", "d": "En manteca de lima y eneldo, cremoso de brócoli y microgreens", "p": 35000 },
+            { "n": "Trucha patagónica", "d": "Papas cubo gratinadas en parmesano y criolla de frutos rojos", "p": 39000 },
+            { "n": "Tabla de mar", "d": "Apanado de mejillones, langostinos, cornalitos, tubos y tentáculos de calamar, salsa agridulce y alioli de ajo, dip de escabeche de pejerrey y mejillones al ajillo, con criolla de tomate, cebolla y cilantro", "p": 57000, "star": true, "b": ["compartir"] },
+            { "n": "Mariscada", "d": "Tentáculos, tubos de calamar, mejillones y langostinos asados en planchita caliente con salsa romesco y chips de papa", "p": 40000, "star": true },
+            { "n": "Cazuela de mariscos", "d": "Con crema, tentáculos y tubos de calamar, mejillones, langostinos y panceta", "p": 35000 }
+          ]
+        },
+        {
+          "id": "noches", "titulo": "Noches especiales", "chip": "Sushi & paella",
+          "nota": "Noches con pique: sushi los miércoles y paella los jueves.",
+          "imagenes": [
+            { "src": "/img/paella.webp", "alt": "Dos paellas con langostinos y mejillones", "ancho": 800, "alto": 800 },
+            { "src": "/img/sushi.webp", "alt": "Armado de rolls de sushi", "ancho": 800, "alto": 800 },
+            { "src": "/img/paella-a-la-mesa.webp", "alt": "Paella servida a la mesa", "ancho": 800, "alto": 800 }
+          ],
+          "items": [
+            { "n": "Sushi", "d": "Todos los miércoles por la noche", "p": 23000 },
+            { "n": "Paella", "d": "Todos los jueves por la noche", "p": 26500 }
+          ]
+        },
+        {
+          "id": "carnes", "titulo": "Carnes",
+          "imagenes": [
+            { "src": "/img/entrecot-con-hueso.webp", "alt": "Entrecot con hueso, papas rotas y chimi de hierbas", "ancho": 800, "alto": 800 },
+            { "src": "/img/milanesa-de-entrana.webp", "alt": "Milanesa de entraña con crema de hongos y papas rejilla", "ancho": 800, "alto": 800 }
+          ],
+          "items": [
+            { "n": "Entrecot con hueso", "d": "Papas rotas, mix de verdes, cherries asados y chimi de hierbas ahumado", "p": 32000 },
+            { "n": "Medallón de lomo", "d": "Papas fondant, duxelles de hongos y fondo de carne", "p": 35000 },
+            { "n": "Milanesa de entraña", "d": "Crema de hongos y papas rejilla", "p": 31000 }
+          ]
+        },
+        {
+          "id": "pastas", "titulo": "Pastas & arroces", "chip": "Pastas & arroces",
+          "imagenes": [
+            { "src": "/img/risotto-de-lima.webp", "alt": "Risotto de lima con langostino", "ancho": 800, "alto": 800 },
+            { "src": "/img/cintas-con-langostinos.webp", "alt": "Cintas con langostinos", "ancho": 800, "alto": 800 }
+          ],
+          "items": [
+            { "n": "Tagliatelle con crema de mariscos", "d": "Crema de tentáculos, tubos de calamar, mejillones y langostinos", "p": 27500, "star": true },
+            { "n": "Lasagna de gambas", "d": "Con espinaca y crema de mar gratinada", "p": 31000 },
+            { "n": "Sorrentinos de trucha ahumada", "d": "Con salsa de vino blanco, limón, manteca y alcaparras", "p": 28000 },
+            { "n": "Cintas con langostinos al ajillo", "p": 31000 },
+            { "n": "Risotto de lima", "d": "Con langostinos", "p": 30000 },
+            { "n": "Risotto de hongos", "d": "Arroz carnaroli, champiñones y portobellos", "p": 25000 },
+            { "n": "Ravioles de pollo y verdura", "p": 24000 },
+            { "n": "Tagliatelle", "p": 18000 },
+            { "n": "Ñoquis", "p": 18000 },
+            { "h": "Salsas" },
+            { "n": "Tuco, crema o mixta", "v": "Sin cargo", "x": 1 },
+            { "n": "Especiales: hongos o bolognesa", "p": 6000, "x": 1 },
+            { "n": "Especiales: frutos de mar y langostinos", "p": 12000, "x": 1 }
+          ]
+        },
+        {
+          "id": "oriental", "titulo": "Comida oriental", "chip": "Oriental",
+          "imagen": { "src": "/img/chow-mein.webp", "alt": "Chow mein con brotes de soja", "ancho": 1600, "alto": 900 },
+          "items": [
+            { "n": "Chop suey de pescado apanado", "d": "Salteado de zanahoria, berenjena, zucchini, chaucha, brócoli, salsa de ostras y brotes de soja", "p": 25000 },
+            { "n": "Chow mein de mejillones", "d": "Mejillones, fideos de arroz, salteado de chaucha, brócoli, zucchini, berenjena, salsa de ostras y brotes de soja", "p": 26000 },
+            { "n": "Chicken chow mein", "d": "Fideos de arroz, salteado de zanahoria, chaucha, brócoli, zucchini, berenjena, salsa de ostras y brotes de soja", "p": 24000 }
+          ]
+        },
+        {
+          "id": "grumetes", "titulo": "Para los grumetes", "chip": "Grumetes",
+          "nota": "Menú para menores de 12 años.",
+          "items": [
+            { "n": "Mini ñoquis o tallarines", "d": "Salsas tuco, crema o mixta", "p": 15000, "star": true },
+            { "n": "Mini milanesa con papas fritas", "p": 18000, "star": true },
+            { "n": "Mini chicken fingers", "d": "Con barbacoa y fritas", "p": 20000 }
+          ]
+        },
+        {
+          "id": "postres", "titulo": "Postres",
+          "imagenes": [
+            { "src": "/img/creme-brulee.webp", "alt": "Crème brûlée con crema batida", "ancho": 800, "alto": 800 },
+            { "src": "/img/peras-al-vino-tinto.webp", "alt": "Peras al vino tinto con helado de americana", "ancho": 800, "alto": 800 },
+            { "src": "/img/tiramisu.webp", "alt": "Tiramisú", "ancho": 800, "alto": 800 }
+          ],
+          "items": [
+            { "n": "Copa de frutos rojos", "d": "Dados de brownie, merengue, helado de americana y salsa de frutos rojos", "p": 13000 },
+            { "n": "Tiramisú", "d": "Cubierto de chocolate amargo", "p": 13000 },
+            { "n": "Peras al vino tinto", "d": "Con crumble de almendras y helado de americana", "p": 13000 },
+            { "n": "Crème brûlée", "d": "Clásico con crema batida", "p": 13000 },
+            { "n": "Flan de dulce de leche", "d": "Con chantilly y/o dulce de leche y salsa de caramelo", "p": 11000 },
+            { "n": "Helado una bocha", "d": "Dulce de leche, americana y chocolate", "p": 9000 },
+            { "n": "Panqueque", "d": "Con dulce de leche y una bocha de helado de americana", "p": 13000 },
+            { "n": "Ensalada de fruta", "p": 9000 }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "bebidas",
+      "nombre": "Bebidas & coctelería",
+      "titulo": "Brindá con la marea",
+      "frase": "Coctelería de autor, vinos y cervezas en Río Cuarto",
+      "kicker": "Bebidas & coctelería",
+      "tema": "celeste",
+      "grabado": "calamar",
+      "lede": "Cócteles de autor con nombre de pez, vinos argentinos y cervezas. Precios en pesos argentinos.",
+      "imagen": { "src": "/img/coctel-de-autor.webp", "alt": "Cóctel de autor con Ramazzotti en la barra de Fishy", "ancho": 1600, "alto": 900 },
+      "grupos": [
+        {
+          "id": "autor", "titulo": "Cócteles de autor", "chip": "De autor",
+          "items": [
+            { "n": "Fishy Tonic", "d": "Gin Spirito Blu, Ramazzotti Rosato, agua tónica, rodaja de pomelo", "p": 11400 },
+            { "n": "Clammy", "d": "Vermut Carpano Bianco, almíbar de jengibre, soda, rodaja de limón", "p": 10100 },
+            { "n": "Bajamar", "d": "Ron Havana Club, Campari, oleo saccharum de pomelo, agua tónica", "p": 11400 },
+            { "n": "Mero", "d": "Ron de coco, licor de almendras, jugo de naranja, frutos rojos", "p": 10800 },
+            { "n": "Rape", "d": "Gin Spirito Blu, Gancia, almíbar de limón, soda, rodaja de pepino", "p": 11400 },
+            { "n": "Ajolote", "d": "Aperol, vodka Sernova regular, jugo de pomelo rosado, almíbar de frambuesas", "p": 11400 },
+            { "n": "Koi", "d": "Gin Spirito Blu, Gancia Hibiscus, agua tónica, rodaja de pomelo", "p": 11400 },
+            { "n": "Molly", "d": "Ramazzotti Rosato, vodka Sernova maracuyá, almíbar de maracuyá, jugo de naranja, soda", "p": 10100 }
+          ]
+        },
+        {
+          "id": "bebidas", "titulo": "Bebidas",
+          "items": [
+            { "n": "Gaseosas 500 cc", "d": "Pepsi, Pepsi Black, 7up, Mirinda", "p": 4800 },
+            { "n": "Gaseosa 269 cc", "d": "Paso de los Toros pomelo / tónica", "p": 4800 },
+            { "n": "Eco de los Andes 500 cc", "d": "Con y sin gas", "p": 4800 },
+            { "n": "Jugo de naranja exprimido natural", "p": 5500 },
+            { "n": "Limonada 1 L", "p": 8500 },
+            { "n": "Limonada 500 cc", "d": "Limón, menta y jengibre", "p": 4800 }
+          ]
+        },
+        {
+          "id": "cervezas", "titulo": "Cervezas",
+          "items": [
+            { "n": "Stella Artois 473 cc", "p": 6500 },
+            { "n": "Andes roja, IPA, lager 473 cc", "p": 6000 },
+            { "n": "Cerveza sin alcohol", "p": 7500 },
+            { "n": "Stella Artois 1 L", "p": 14000 },
+            { "n": "Andes roja, IPA, lager 1 L", "p": 12000 },
+            { "n": "Corona 710 cc", "p": 12000 }
+          ]
+        },
+        {
+          "id": "malbec", "titulo": "Vinos tintos · Malbec", "chip": "Malbec",
+          "items": [
+            { "n": "Nicasia Malbec", "p": 26500 },
+            { "n": "Fabre Montmayou Classic Malbec", "p": 20000 },
+            { "n": "Fabre Montmayou Terruño Reserva Malbec", "p": 30000 },
+            { "n": "Killka Malbec", "p": 19000 },
+            { "n": "Salentein Reserva Malbec", "p": 26600 },
+            { "n": "Salentein Reserva Corte de Tintas", "p": 32000 },
+            { "n": "Las Perdices Reserva Malbec", "p": 25000 },
+            { "n": "Las Perdices Malbec", "p": 20000 },
+            { "n": "Las Perdices Gualtallary Malbec", "p": 35000 },
+            { "n": "Las Perdices La Consulta Malbec", "p": 35000 },
+            { "n": "Álamos Reserve Malbec", "p": 22000 },
+            { "n": "Luigi Bosca Malbec", "p": 35000 },
+            { "n": "Copa Las Perdices Reserva Malbec", "p": 6500 }
+          ]
+        },
+        {
+          "id": "cabernet", "titulo": "Vinos tintos · Cabernet", "chip": "Cabernet",
+          "items": [
+            { "n": "Fabre Montmayou Terruño Reserva Cabernet Sauvignon", "p": 30000 },
+            { "n": "Las Perdices Cabernet Sauvignon", "p": 20000 },
+            { "n": "Don Nicanor Barrel Select Cabernet Franc", "p": 30000 },
+            { "n": "Fabre Montmayou Terruño Cabernet Franc", "p": 25000 },
+            { "n": "Las Perdices Ala Colorada Cabernet Franc", "p": 30000 },
+            { "n": "Nicasia Cabernet Franc", "p": 25000 }
+          ]
+        },
+        {
+          "id": "tintos-otras", "titulo": "Vinos tintos · Otras cepas", "chip": "Otras cepas",
+          "items": [
+            { "n": "Ruca Malen Capítulo 2 Pinot Noir", "p": 27000 },
+            { "n": "Álamos Pinot Noir", "p": 26000 },
+            { "n": "Las Perdices Ala Colorada Ancellotta", "p": 30000 },
+            { "n": "Las Perdices Ala Colorada Petit Verdot", "p": 30000 }
+          ]
+        },
+        {
+          "id": "blancos", "titulo": "Vinos blancos", "chip": "Blancos",
+          "items": [
+            { "n": "Álamos Reserve Chardonnay", "p": 22000 },
+            { "n": "Fabre Montmayou Classic Chardonnay", "p": 20000 },
+            { "n": "Luigi Bosca Chardonnay", "p": 35000 },
+            { "n": "Don Nicanor Sauvignon Blanc", "p": 25000 },
+            { "n": "Killka Sauvignon Blanc", "p": 19000 },
+            { "n": "Las Perdices Sauvignon Blanc", "p": 20000 },
+            { "n": "Las Perdices Torrontés Dulce", "p": 20000 },
+            { "n": "Álamos Dulce Natural", "p": 22000 },
+            { "n": "Nieto Senetiner Patrimonial Semillón", "p": 25000 },
+            { "n": "Salentein Reserva Corte de Blancas", "p": 32000 },
+            { "n": "Las Perdices Riesling", "p": 30300 },
+            { "n": "Copa Las Perdices Chardonnay", "p": 6500 }
+          ]
+        },
+        {
+          "id": "rosados", "titulo": "Vinos rosados", "chip": "Rosados",
+          "items": [
+            { "n": "H.J. Fabre Malbec Rosé", "p": 22000 },
+            { "n": "Salentein Rosado", "p": 32000 },
+            { "n": "Álamos Maceración Atenuada", "p": 28000 }
+          ]
+        },
+        {
+          "id": "espumantes", "titulo": "Espumantes",
+          "items": [
+            { "n": "Barón B Extra Brut", "p": 49500 },
+            { "n": "Salentein Brut Nature", "p": 30300 },
+            { "n": "Las Perdices Brut Nature", "p": 28000 },
+            { "n": "Chandon Extra Brut", "p": 38000 },
+            { "n": "Nieto Senetiner Extra Brut", "p": 28000 },
+            { "n": "Nieto Senetiner Brut Nature", "p": 28000 },
+            { "n": "Salentein Blanc de Blancs", "p": 30300 },
+            { "n": "Partridge Extra Brut", "p": 20000 },
+            { "n": "Copa de espumante", "p": 6500 }
+          ]
+        },
+        {
+          "id": "whisky", "titulo": "Whisky",
+          "items": [
+            { "n": "Ballantine's", "p": 10500 },
+            { "n": "Jameson", "p": 11000 },
+            { "n": "Johnnie Walker Red Label", "p": 11500 },
+            { "n": "Johnnie Walker Black Label", "p": 14500 }
+          ]
+        },
+        {
+          "id": "licores", "titulo": "Licores",
+          "items": [
+            { "n": "Licor de café espresso Borghetti", "p": 8000 },
+            { "n": "Baileys", "p": 12000 },
+            { "n": "Malibu", "p": 9100 },
+            { "n": "Strega Limoncello", "p": 9100 }
+          ]
+        },
+        {
+          "id": "gin", "titulo": "Gin tonic",
+          "items": [
+            { "n": "Gin Spirito Blu", "p": 8500 },
+            { "n": "Beefeater", "p": 9800 },
+            { "n": "Beefeater Pink", "p": 9800 },
+            { "n": "Tanqueray clásica", "p": 9900 },
+            { "n": "Tanqueray Royal / Sevilla", "p": 12000 },
+            { "n": "Bombay", "p": 12000 }
+          ]
+        },
+        {
+          "id": "clasicos", "titulo": "Cócteles clásicos", "chip": "Clásicos",
+          "imagen": { "src": "/img/spritz-carpano.webp", "alt": "Dos spritz en la barra", "ancho": 1600, "alto": 900 },
+          "items": [
+            { "n": "Fernet Branca con Coca-Cola", "p": 8500 },
+            { "n": "Fernet Brancamenta y soda", "p": 8500 },
+            { "n": "Carpano Bianco Tonic", "d": "Ricetta italiana: vermut Carpano Bianco, agua tónica, rodaja de limón", "p": 8500 },
+            { "n": "Copa vermut Carpano", "p": 8500 },
+            { "n": "Campari Tonic", "d": "Campari, agua tónica, rodaja de limón", "p": 8500 },
+            { "n": "Garibaldi", "d": "Campari, jugo de naranja, rodaja de naranja", "p": 8500 },
+            { "n": "Cuba Libre", "d": "Ron Havana Club, Coca-Cola, rodaja de limón", "p": 8500 },
+            { "n": "Aperol Spritz", "d": "Aperol, espumante extra brut, soda, rodaja de naranja", "p": 9500 },
+            { "n": "Blu Negroni", "d": "Gin Spirito Blu, vermut Carpano Rosso, bitter rojo, rodaja de naranja", "p": 9500 },
+            { "n": "Negroni Perfetto", "d": "Gin importado, vermut Antica Formula, Campari, rodaja de naranja", "p": 14500 },
+            { "n": "Mojito", "d": "Frutos rojos o maracuyá. Ron, lima, menta y soda", "p": 11000 }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cafeteria",
+      "nombre": "Cafetería & desayunos",
+      "titulo": "Una pausa en el puerto",
+      "frase": "Cafetería, desayunos y meriendas en Río Cuarto",
+      "kicker": "Cafetería, desayunos & meriendas",
+      "tema": "claro",
+      "grabado": "pulpo",
+      "lede": "Café, desayunos y meriendas para arrancar o frenar el día. Precios en pesos argentinos.",
+      "grupos": [
+        {
+          "id": "cafe", "titulo": "Cafetería",
+          "items": [
+            { "n": "Café / cortado / lágrima", "p": 3900 },
+            { "n": "Café jarrito cortado / lágrima", "p": 4000 },
+            { "n": "Café doble cortado / lágrima", "p": 4200 },
+            { "n": "Té o mate cocido con leche", "p": 4200 },
+            { "n": "Té o mate cocido", "p": 4000 },
+            { "n": "Té Curate Alma", "p": 4600 },
+            { "n": "Chocolatada", "p": 4200 },
+            { "n": "Vaso de leche frío o caliente", "p": 4200 },
+            { "n": "Yogurt", "p": 4200 },
+            { "n": "Submarino", "p": 5300 },
+            { "n": "Cappuccino", "d": "Café, leche y chocolate rallado", "p": 5800 },
+            { "n": "Café irlandés", "d": "Café, whisky, crema y canela", "p": 6200 },
+            { "n": "Agregado crema", "p": 900, "x": 1 },
+            { "n": "Agregado leche especial", "p": 900, "x": 1 }
+          ]
+        },
+        {
+          "id": "desayunos", "titulo": "Desayunos & meriendas", "chip": "Desayunos",
+          "items": [
+            { "n": "Clásico", "d": "Café doble o infusión, 2 medialunas o 2 criollos, jugo de naranja chico", "p": 8500 },
+            { "n": "De campo", "d": "Café doble o infusión, 2 tostadas de pan de campo, 2 dips, jugo chico", "p": 10300 },
+            { "n": "Americano", "d": "Café doble o infusión, 2 tostadas de pan de molde, huevos revueltos, panceta, jamón cocido y queso tybo, jugo chico", "p": 15200 },
+            { "n": "Proteico", "d": "Café doble o infusión, 2 tostadas de pan de molde, huevos revueltos, palta, jamón cocido y queso tybo, jugo chico", "p": 16700 },
+            { "n": "Natural y liviano", "d": "Yogurt con fruta y granola, 1 tostada de pan integral, 1 untable a elección, jugo chico", "p": 15100 },
+            { "n": "Keto", "d": "Café doble o infusión, pan nube, mousse de palta, jamón cocido, queso tybo, jugo chico", "p": 12300 },
+            { "n": "Infantil", "d": "Chocolatada fría o caliente, o jugo de naranja grande y 2 tostaditos de jamón", "p": 7700 }
+          ]
+        },
+        {
+          "id": "acompanar", "titulo": "Para acompañar",
+          "items": [
+            { "n": "Criollo", "p": 600 },
+            { "n": "Medialuna", "p": 1100 },
+            { "n": "Croissant", "p": 4000 },
+            { "n": "Mafalda", "p": 6800 },
+            { "n": "Tostada de pan casero", "p": 1100 },
+            { "n": "Feta de jamón y queso", "p": 2800 },
+            { "n": "Pan de almendra keto", "p": 4500 },
+            { "n": "Pan nube keto", "p": 2500 },
+            { "n": "Dip de palta", "p": 3000 },
+            { "n": "Huevo revuelto con jamón y queso", "p": 6000 },
+            { "n": "Dips", "d": "Mermelada, queso, dulce de leche o manteca", "p": 1000 },
+            { "n": "Tostada de harinas alternativas", "p": 2200 }
+          ]
+        },
+        {
+          "id": "media-tarde", "titulo": "Media tarde",
+          "items": [
+            { "n": "Tostado de jamón y queso", "d": "Pan de campo, jamón cocido, queso tybo y chips de papa", "p": 10200 },
+            { "n": "Tostado de crudo y queso", "d": "Pan de campo, jamón crudo, queso tybo, manteca y chips de papa", "p": 11200 },
+            { "n": "Tostado veggie", "d": "Pan de campo con semillas, queso tybo, tomate, mousse de palta, rúcula y chips de papa", "p": 11200 },
+            { "n": "Tostón Fishy", "d": "Pan de campo, huevo revuelto, palta y chips de papa", "p": 12500, "star": true }
+          ]
+        },
+        {
+          "id": "harinas", "titulo": "Harinas alternativas", "chip": "Harinas alt.",
+          "nota": "Si tenés celiaquía, avisanos antes de pedir.",
+          "items": [
+            { "n": "Clásico de harinas alternativas", "d": "Café con leche o té con tostadas de trigo sarraceno, harina de arroz y fécula de mandioca, 2 dips a elección y jugo de naranja", "p": 8400 }
+          ]
+        }
+      ]
+    }
+  ]
+}

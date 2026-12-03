@@ -1,0 +1,93 @@
+---
+import Base from "../layouts/Base.astro";
+import Foto from "../components/Foto.astro";
+import sitio from "../data/sitio.json";
+import { ICO, Art, SelloFishy } from "../lib/ui.js";
+import { linkWhatsapp } from "../lib/whatsapp.js";
+
+const l = sitio.local;
+const wa = linkWhatsapp("donde-estamos");
+
+// Restaurant de schema.org: solo con datos confirmados (los null no se publican)
+const jsonld = {
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  name: sitio.nombreCompleto,
+  url: new URL("/donde-estamos", Astro.site).href,
+  image: new URL(sitio.imagenCompartir, Astro.site).href,
+  servesCuisine: ["Pescados y mariscos", "Cafetería", "Coctelería"],
+  priceRange: "$$",
+  menu: new URL("/carta-de-mar", Astro.site).href,
+  acceptsReservations: true,
+  address: {
+    "@type": "PostalAddress",
+    ...(l.direccion ? { streetAddress: l.direccion } : {}),
+    addressLocality: sitio.ciudad,
+    addressRegion: sitio.provincia,
+    addressCountry: "AR",
+  },
+  ...(l.telefono ? { telephone: "+54 " + l.telefono } : {}),
+  ...(l.maps ? { hasMap: l.maps } : {}),
+  sameAs: [sitio.instagram.url],
+};
+const fachada = { src: "/img/fachada-fishy.webp", alt: "La fachada de Fishy en Río Cuarto", ancho: 1600, alto: 900 };
+const salon = { src: "/img/salon-fishy.webp", alt: "El salón de Fishy de noche, con lámparas de mimbre", ancho: 1600, alto: 900 };
+---
+<Base
+  titulo="Dónde estamos · Fishy, resto de mar en Río Cuarto"
+  descripcion={`Fishy, restaurante de pescados y mariscos en ${sitio.ciudad}. Dirección, horarios, reservas por WhatsApp y cómo llegar.`}
+  tema="claro"
+  volver
+  jsonld={jsonld}
+>
+  <div class="sheet">
+    <header class="carta-head">
+      <p class="kicker">El local</p>
+      <h1 class="carta-title">Tirá el ancla<span class="carta-h1-frase">Fishy · Resto de mar en {sitio.ciudad}</span></h1>
+      <p class="carta-lede">{l.texto}</p>
+      <Fragment set:html={Art("calamar", "grabado grabado--calamar")} />
+    </header>
+
+    <Foto foto={fachada} clase="foto-portada" prioridad />
+
+    <dl class="local-datos">
+      <div>
+        <dt>Dirección</dt>
+        <dd>{l.direccion ?? <span class="pendiente">Dirección pendiente</span>}<br />{sitio.ciudad}, {sitio.provincia}</dd>
+      </div>
+      <div>
+        <dt>Horarios</dt>
+        <dd>
+          {l.horarios ?? <span class="pendiente">Horarios pendientes</span>}
+          <br />Menú ejecutivo: lunes a viernes al mediodía
+          <br />Sushi los miércoles y paella los jueves, a la noche
+        </dd>
+      </div>
+      <div>
+        <dt>Teléfono</dt>
+        <dd>
+          {l.telefono
+            ? <a href={`tel:+54${l.telefono.replace(/\s/g, "")}`} data-track="click_telefono">{l.telefono}</a>
+            : <span class="pendiente">Teléfono pendiente</span>}
+        </dd>
+      </div>
+    </dl>
+
+    <div class="local-botones">
+      <a class="btn btn--wide btn--accent" href={wa} target="_blank" rel="noopener" data-track="click_whatsapp">
+        <Fragment set:html={ICO.wa} /><span class="btn-title">Anclá tu mesa</span><span class="btn-sub">Reservas por WhatsApp</span>
+      </a>
+      <a class="btn btn--wide" href={l.maps} target="_blank" rel="noopener" data-track="click_como_llegar">
+        <Fragment set:html={ICO.pin} /><span class="btn-title">Cómo llegar</span><span class="btn-sub">Google Maps</span>
+      </a>
+    </div>
+
+    <Foto foto={salon} clase="foto-portada foto-salon" />
+
+    <footer class="carta-foot">
+      <Fragment set:html={SelloFishy()} />
+      <p>Fishy · Resto de mar · {sitio.ciudad}, {sitio.provincia}</p>
+      <a class="next" href="/carta-de-mar">Ver la carta <span aria-hidden="true">→</span></a>
+    </footer>
+  </div>
+</Base>

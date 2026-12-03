@@ -1,0 +1,23 @@
+---
+/* Foto de la carta: las fotos ilustran algunas secciones, no todas.
+   Si no hay foto (o el src no es local, /img/...), no se muestra nada. */
+interface Props {
+  foto?: { src: string; alt: string; ancho: number; alto: number } | null;
+  clase?: string;
+  prioridad?: boolean;
+}
+const { foto, clase = "", prioridad = false } = Astro.props;
+const local = foto?.src?.startsWith("/");
+---
+{local && (
+  <img
+    class={`foto ${clase}`}
+    src={foto!.src}
+    alt={foto!.alt}
+    width={foto!.ancho}
+    height={foto!.alto}
+    loading={prioridad ? "eager" : "lazy"}
+    fetchpriority={prioridad ? "high" : undefined}
+    decoding="async"
+  />
+)}

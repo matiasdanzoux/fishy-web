@@ -1,0 +1,36 @@
+{
+  "marca": "Fishy",
+  "nombreCompleto": "Fishy · Resto de mar",
+  "descripcion": "Un mar de sabores en Río Cuarto. Carta de mar, cafetería y coctelería de autor. Sushi los miércoles y paella los jueves.",
+  "claim": "Un mar de sabores",
+  "ciudad": "Río Cuarto",
+  "provincia": "Córdoba",
+  "imagenCompartir": "/img/fishy-compartir.jpg",
+  "instagram": { "usuario": "fishyrestaurante", "url": "https://www.instagram.com/fishyrestaurante/" },
+
+  "whatsappReservas": "5493585486588",
+  "mensajeReserva": "¡Hola! Quiero reservar una mesa en Fishy para el día ___ a las ___, somos ___ personas.",
+
+  "local": {
+    "direccion": null,
+    "telefono": null,
+    "horarios": null,
+    "maps": "https://www.google.com/maps/search/?api=1&query=Fishy%20Restaurante&query_place_id=ChIJIaQUWysB0pURkYLebMN7_0Y",
+    "texto": "Pescados, mariscos y coctelería de autor en Río Cuarto. Cafetería desde la mañana, menú ejecutivo al mediodía y noches con pique."
+  },
+
+  "novedades": [
+    { "id": "noches-con-pique", "titulo": "Noches con pique", "texto": "Sushi los miércoles. Paella los jueves. Reservá, que se llena el bote.", "link": "/carta-de-mar#g-noches" },
+    { "id": "menu-ejecutivo", "titulo": "Menú ejecutivo $20.000", "texto": "Plato principal + agua o gaseosa. De lunes a viernes al mediodía.", "link": "/carta-de-mar#g-ejecutivo" },
+    { "id": "cocteles-de-autor", "titulo": "Cócteles de autor", "texto": "Fishy Tonic, Bajamar, Koi, Ajolote… la barra también sale a pescar.", "link": "/bebidas#g-autor" }
+  ],
+
+  "grupo": [
+    { "nombre": "Restaurante Golf Club Río Cuarto", "url": null },
+    { "nombre": "Calle 9", "url": null },
+    { "nombre": "Marrero Catering", "url": null },
+    { "nombre": "Parla · Pizza e Caffè", "url": "https://parla-pizza-e-caffe.netlify.app" }
+  ],
+
+  "creditoAgencia": { "mostrar": false, "texto": "Diseño web: Roaming", "url": "https://roamingagencia.com.ar" }
+}
