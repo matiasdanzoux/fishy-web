@@ -356,7 +356,7 @@ svg{display:block}
   .btn-title{font-size:26px}
   .btn-sub{font-size:9.5px}
   .btn--wide{grid-column:span 2;min-height:120px}
-  .novedad.btn--wide{grid-column:span 4}
+  .novedad.btn--wide,.btn--llegar{grid-column:span 4}
   .novedad-title{font-size:26px}
   .pulpo{width:760px;top:40px;left:auto;right:-120px;opacity:.13;transform:none}
   @keyframes flota{0%{transform:rotate(-3deg)}100%{transform:rotate(2deg) translateY(-12px)}}
