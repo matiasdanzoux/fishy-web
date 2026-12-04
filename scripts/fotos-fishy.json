@@ -9,7 +9,7 @@
     { "entrada": "IMG_0229.jpg", "nombre": "salmon-en-miso", "tipo": "portada", "foco": "centre" },
     { "entrada": "IMG_3963.jpg", "nombre": "ceviche-de-pesca-del-dia", "tipo": "portada", "foco": "centre" },
     { "entrada": "IMG_3348.jpg", "nombre": "langostinos-panko", "tipo": "cuadrada", "foco": "south" },
-    { "entrada": "IMG_3506.jpg", "nombre": "wraps-de-pollo", "tipo": "portada", "foco": "south" },
+    { "entrada": "../recortes/IMG_3506-plato.jpg", "nombre": "wraps-de-pollo", "tipo": "portada", "foco": "centre" },
     { "entrada": "IMG_2251.jpg", "nombre": "duo-de-brusquetas", "tipo": "portada", "foco": "centre" },
     { "entrada": "IMG_3051.jpg", "nombre": "tabla-de-fiambres", "tipo": "cuadrada", "foco": "south" },
     { "entrada": "IMG_2218.jpg", "nombre": "conos-de-mar", "tipo": "portada", "foco": "centre" },

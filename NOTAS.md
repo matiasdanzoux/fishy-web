@@ -7,9 +7,9 @@
 - [x] WhatsApp de reservas 358 548-6588 confirmado (dic 4).
 
 ## Para confirmar con el cliente
-- [ ] Menú ejecutivo: el "20% de descuento" en postres, ¿aplica así?
+- [x] Menú ejecutivo: queda como está (dic 4).
 - [ ] WiFi: no se publica (regla heredada de Parla). Confirmar que sigue igual.
-- [ ] Foto de sushi: se ve un delantal "Marrero catering". ¿Sirve o se cambia?
+- [x] Fotos: quedan las que están (dic 4). Wrap recentrado en el plato.
 - [ ] Fotos con personas (#3, 5, 14, 15, 43, 50, 54 de la hoja de contactos): no se usaron. ¿Hay permiso?
 - [ ] Cafetería sin fotos: no había fotos de café/desayunos en el zip.
 - [ ] Licencia web de Addington (por ahora Fraunces).
