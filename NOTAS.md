@@ -1,7 +1,7 @@
 # Pendientes Fishy (diciembre 2026)
 
 ## Datos que faltan (se ven en naranja mientras no esté `PUBLIC_INDEXAR`)
-- [ ] Dirección exacta del local (`sitio.json` → `local.direccion`).
+- [ ] Dirección exacta del local (`sitio.json` → `local.direccion`). El link de Maps ya está cargado (dic 4).
 - [ ] Horarios (`local.horarios`).
 - [ ] Teléfono fijo, si lo hay (`local.telefono`).
 - [ ] Confirmar el WhatsApp de reservas 358 548-6588: en Framer el botón decía "pronto".
@@ -16,6 +16,6 @@
 - [ ] Crédito de agencia en el pie.
 
 ## Lanzamiento
-1. Repo en GitHub → importar en Netlify (cuenta del cliente).
-2. Cargar `SITE_URL` con la dirección provisoria de Netlify.
+1. ~~Repo en GitHub → importar en Netlify (cuenta del cliente).~~ Hecho: fishy-resto-de-mar.netlify.app
+2. ~~Cargar `SITE_URL` con la dirección provisoria de Netlify.~~ Hecho.
 3. Revisar todo con el cliente; recién ahí dominio + `PUBLIC_INDEXAR=true`.
