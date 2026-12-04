@@ -28,6 +28,12 @@ const jsonld = {
   },
   ...(l.telefono ? { telephone: "+54 " + l.telefono } : {}),
   ...(l.maps ? { hasMap: l.maps } : {}),
+  ...(l.horarios ? { openingHoursSpecification: [
+    { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], opens: "08:00", closes: "16:00" },
+    { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], opens: "18:00", closes: "23:59" },
+    { "@type": "OpeningHoursSpecification", dayOfWeek: ["Saturday", "Sunday"], opens: "09:00", closes: "15:00" },
+    { "@type": "OpeningHoursSpecification", dayOfWeek: ["Saturday", "Sunday"], opens: "19:00", closes: "23:59" },
+  ] } : {}),
   sameAs: [sitio.instagram.url],
 };
 const fachada = { src: "/img/fachada-fishy.webp", alt: "La fachada de Fishy en Río Cuarto", ancho: 1600, alto: 900 };
@@ -58,7 +64,7 @@ const salon = { src: "/img/salon-fishy.webp", alt: "El salón de Fishy de noche,
       <div>
         <dt>Horarios</dt>
         <dd>
-          {l.horarios ?? <span class="pendiente">Horarios pendientes</span>}
+          {l.horarios ? l.horarios.map((h, i) => <>{i > 0 && <br />}{h}</>) : <span class="pendiente">Horarios pendientes</span>}
           <br />Menú ejecutivo: lunes a viernes al mediodía
           <br />Sushi los miércoles y paella los jueves, a la noche
         </dd>

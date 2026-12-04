@@ -2,9 +2,9 @@
 
 ## Datos que faltan (se ven en naranja mientras no esté `PUBLIC_INDEXAR`)
 - [x] Dirección: Av. Marconi 650 (dic 4). Link de Maps cargado.
-- [ ] Horarios (`local.horarios`).
-- [ ] Teléfono fijo, si lo hay (`local.telefono`).
-- [ ] Confirmar el WhatsApp de reservas 358 548-6588: en Framer el botón decía "pronto".
+- [x] Horarios: L a V 8–16 y 18–00; finde y feriados 9–15 y 19–00 (dic 4).
+- [x] Teléfono: 3585 486588 (el mismo del WhatsApp).
+- [x] WhatsApp de reservas 358 548-6588 confirmado (dic 4).
 
 ## Para confirmar con el cliente
 - [ ] Menú ejecutivo: el "20% de descuento" en postres, ¿aplica así?

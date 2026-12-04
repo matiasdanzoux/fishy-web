@@ -13,8 +13,8 @@
 
   "local": {
     "direccion": "Av. Marconi 650",
-    "telefono": null,
-    "horarios": null,
+    "telefono": "3585 486588",
+    "horarios": ["Lunes a viernes: 8 a 16 h y 18 a 00 h", "Fines de semana y feriados: 9 a 15 h y 19 a 00 h"],
     "maps": "https://maps.app.goo.gl/9NDrf9hryL3dMmMr6",
     "texto": "Pescados, mariscos y coctelería de autor en Río Cuarto. Cafetería desde la mañana, menú ejecutivo al mediodía y noches con pique."
   },
