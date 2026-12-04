@@ -12,7 +12,7 @@
   "mensajeReserva": "¡Hola! Quiero reservar una mesa en Fishy para el día ___ a las ___, somos ___ personas.",
 
   "local": {
-    "direccion": null,
+    "direccion": "Av. Marconi 650",
     "telefono": null,
     "horarios": null,
     "maps": "https://maps.app.goo.gl/9NDrf9hryL3dMmMr6",

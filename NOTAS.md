@@ -1,7 +1,7 @@
 # Pendientes Fishy (diciembre 2026)
 
 ## Datos que faltan (se ven en naranja mientras no esté `PUBLIC_INDEXAR`)
-- [ ] Dirección exacta del local (`sitio.json` → `local.direccion`). El link de Maps ya está cargado (dic 4).
+- [x] Dirección: Av. Marconi 650 (dic 4). Link de Maps cargado.
 - [ ] Horarios (`local.horarios`).
 - [ ] Teléfono fijo, si lo hay (`local.telefono`).
 - [ ] Confirmar el WhatsApp de reservas 358 548-6588: en Framer el botón decía "pronto".
