@@ -54,7 +54,7 @@
         },
         {
           "id": "tacos", "titulo": "Tacos & wraps", "chip": "Tacos & wraps",
-          "imagen": { "src": "/img/wraps-de-pollo.webp", "alt": "Wraps con papas chips", "ancho": 1600, "alto": 900 },
+          "imagen": { "src": "/img/wraps-de-pollo.webp", "alt": "Wraps con papas chips", "ancho": 1600, "alto": 900, "posicion": "50% 25%" },
           "items": [
             { "n": "Tacos al estilo Baja California (2)", "d": "Mousse de palta, pescado apanado, salsa llajwa y cilantro", "p": 24000 },
             { "n": "Tacos de pollo (2)", "d": "Mousse de palta, pollo apanado, salsa llajwa y cilantro", "p": 24000 },
@@ -80,7 +80,7 @@
         },
         {
           "id": "triolet", "titulo": "Triolet Fishy", "chip": "Triolet",
-          "imagen": { "src": "/img/conos-de-mar.webp", "alt": "Conos de mar con papas fritas y mayonesa de lima", "ancho": 1600, "alto": 900 },
+          "imagen": { "src": "/img/conos-de-mar.webp", "alt": "Conos de mar con papas fritas y mayonesa de lima", "ancho": 1600, "alto": 900, "posicion": "50% 20%" },
           "items": [
             { "n": "Conos de mar", "d": "Langostinos, rabas y papas fritas con mayonesa de lima", "p": 38900, "star": true },
             { "n": "Conos mixto", "d": "Chicken fingers, papas fritas, bastones de mozzarella con mayonesa de lima", "p": 32400, "star": true }
@@ -169,7 +169,7 @@
         },
         {
           "id": "oriental", "titulo": "Comida oriental", "chip": "Oriental",
-          "imagen": { "src": "/img/chow-mein.webp", "alt": "Chow mein con brotes de soja", "ancho": 1600, "alto": 900 },
+          "imagen": { "src": "/img/chow-mein.webp", "alt": "Chow mein con brotes de soja", "ancho": 1600, "alto": 900, "posicion": "50% 75%" },
           "items": [
             { "n": "Chop suey de pescado apanado", "d": "Salteado de zanahoria, berenjena, zucchini, chaucha, brócoli, salsa de ostras y brotes de soja", "p": 25000 },
             { "n": "Chow mein de mejillones", "d": "Mejillones, fideos de arroz, salteado de chaucha, brócoli, zucchini, berenjena, salsa de ostras y brotes de soja", "p": 26000 },

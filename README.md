@@ -20,7 +20,7 @@ npm run build      # genera dist/
 | `src/pages/index.astro` | Home tipo link-hub: botones de la carta, reservas, cómo llegar, novedades. |
 | `src/pages/[categoria].astro` | Páginas de la carta: `/carta-de-mar`, `/bebidas`, `/cafeteria`. |
 | `src/pages/donde-estamos.astro` | Datos del local, con JSON-LD `Restaurant`. |
-| `src/components/Foto.astro` | Muestra la foto local (`/img/...`) con su ancho y alto. Sin foto no se muestra nada. |
+| `src/components/Foto.astro` | Muestra la foto local (`/img/...`) con su ancho y alto. Sin foto no se muestra nada. `posicion` opcional (ej. `"50% 20%"`) elige qué parte se ve en escritorio, donde el recorte es más apaisado. |
 | `src/lib/whatsapp.js` | Arma el link de WhatsApp con el mensaje de reserva y la página de origen. |
 | `src/scripts/origen.js` | Eventos de medición (`data-track`). |
 | `src/lib/ui.js` | Piezas de interfaz: logo, sello, grabados, ítems de carta. |

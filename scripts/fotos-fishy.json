@@ -12,7 +12,7 @@
     { "entrada": "../recortes/IMG_3506-plato.jpg", "nombre": "wraps-de-pollo", "tipo": "portada", "foco": "centre" },
     { "entrada": "IMG_2251.jpg", "nombre": "duo-de-brusquetas", "tipo": "portada", "foco": "centre" },
     { "entrada": "IMG_3051.jpg", "nombre": "tabla-de-fiambres", "tipo": "cuadrada", "foco": "south" },
-    { "entrada": "IMG_2218.jpg", "nombre": "conos-de-mar", "tipo": "portada", "foco": "centre" },
+    { "entrada": "../recortes/IMG_2218-conos.jpg", "nombre": "conos-de-mar", "tipo": "portada", "foco": "centre" },
     { "entrada": "IMG_1559.jpg", "nombre": "gohan-de-langostinos-crispy", "tipo": "portada", "foco": "centre" },
 
     { "entrada": "IMG_3369.jpg", "nombre": "pacu-del-litoral", "tipo": "cuadrada", "foco": "centre" },
